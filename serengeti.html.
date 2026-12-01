@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Discover Serengeti National Park in Tanzania. Explore the Great Migration, Big Five, wildlife, birds, landscapes and safari experiences with Safari with Geofrey.">
+
+<meta name="keywords" content="Serengeti National Park, Serengeti Safari, Great Migration Tanzania, Tanzania Wildlife, Safari with Geofrey">
+
+<link rel="icon" type="image/png" href="Logo.png">
+<link rel="apple-touch-icon" href="Logo.png">
+
+<title>Serengeti National Park | Safari with Geofrey</title>
+
+<style>
+:root {
+--green:#173d32;
+--green2:#245647;
+--clay:#b85d3d;
+--cream:#f7f5ef;
+--ink:#1d2924;
+--muted:#66716b;
+}
+
+* {box-sizing:border-box;}
+
+html {scroll-behavior:smooth;}
+
+body {
+margin:0;
+font-family:Arial, sans-serif;
+background:var(--cream);
+color:var(--ink);
+line-height:1.7;
+}
+
+.wrap {
+width:min(1120px,92%);
+margin:auto;
+}
+
+header {
+background:white;
+position:sticky;
+top:0;
+z-index:10;
+border-bottom:1px solid #eee;
+}
+
+.nav {
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:12px 0;
+gap:15px;
+}
+
+.logo img {
+height:55px;
+width:auto;
+}
+
+.navlinks {
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.navlinks a {
+text-decoration:none;
+font-weight:bold;
+font-size:14px;
+color:var(--green);
+}
+
+.navlinks a:hover {color:var(--clay);}
+
+.hero {
+min-height:570px;
+display:flex;
+align-items:center;
+color:white;
+background:
+linear-gradient(rgba(10,30,22,.45),rgba(10,30,22,.75)),
+url('Serengeti-plains.jpg') center/cover no-repeat;
+}
+
+.hero-content {
+padding:90px 0;
+max-width:780px;
+}
+
+.eyebrow {
+color:#f2c8a8;
+font-weight:bold;
+letter-spacing:3px;
+text-transform:uppercase;
+font-size:14px;
+}
+
+.hero h1 {
+font-size:clamp(42px,7vw,76px);
+line-height:1.05;
+margin:15px 0;
+}
+
+.hero p {
+font-size:19px;
+max-width:650px;
+}
+
+.btn {
+display:inline-block;
+padding:13px 22px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+margin:10px 8px 0 0;
+}
+
+.primary {
+background:var(--clay);
+color:white;
+}
+
+.outline {
+border:2px solid white;
+color:white;
+}
+
+section {padding:70px 0;}
+
+.section-head {
+max-width:760px;
+margin-bottom:30px;
+}
+
+.kicker {
+color:var(--clay);
+font-weight:bold;
+text-transform:uppercase;
+letter-spacing:2px;
+font-size:13px;
+}
+
+h2 {
+color:var(--green);
+font-size:clamp(28px,4vw,40px);
+line-height:1.2;
+margin:8px 0 15px;
+}
+
+p {color:var(--muted);}
+
+.intro-grid {
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:35px;
+align-items:center;
+}
+
+.intro-grid img {
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.stats {
+background:var(--green);
+color:white;
+}
+
+.stats-grid {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.stat {
+text-align:center;
+padding:20px 10px;
+}
+
+.stat strong {
+display:block;
+font-size:30px;
+color:#f2c8a8;
+}
+
+.stat span {
+font-size:14px;
+}
+
+.wildlife-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.wildlife-card {
+background:white;
+border-radius:13px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+.wildlife-card img {
+width:100%;
+height:210px;
+object-fit:cover;
+display:block;
+}
+
+.wildlife-card div {padding:18px;}
+
+.wildlife-card h3 {
+color:var(--green);
+margin:0 0 8px;
+}
+
+.migration {
+background:#e9eee7;
+}
+
+.migration img {
+width:100%;
+height:380px;
+object-fit:cover;
+border-radius:14px;
+margin-top:20px;
+}
+
+.info-grid {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:22px;
+}
+
+.info-card {
+background:white;
+padding:25px;
+border-radius:13px;
+}
+
+.info-card h3 {
+color:var(--green);
+margin-top:0;
+}
+
+.info-card ul {
+padding-left:20px;
+color:var(--muted);
+}
+
+.journey {
+background:var(--green);
+color:white;
+}
+
+.journey h2 {color:white;}
+
+.journey-grid {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+}
+
+.journey-card {
+background:#245647;
+padding:25px;
+border-radius:13px;
+}
+
+.journey-card h3 {color:#f2c8a8;}
+
+.journey-card p {color:#edf2ed;}
+
+.cta {
+text-align:center;
+background:#e9eee7;
+}
+
+.cta h2 {max-width:700px;margin:10px auto;}
+
+.cta p {max-width:650px;margin:15px auto;}
+
+footer {
+background:#102b23;
+color:white;
+padding:30px 0;
+text-align:center;
+}
+
+footer p {color:#d2ded6;}
+
+@media(max-width:750px) {
+.nav {
+align-items:flex-start;
+flex-direction:column;
+}
+.navlinks {gap:12px;}
+.intro-grid,
+.info-grid,
+.journey-grid {grid-template-columns:1fr;}
+.stats-grid {grid-template-columns:1fr 1fr;}
+.wildlife-grid {grid-template-columns:1fr 1fr;}
+.hero {min-height:500px;}
+}
+
+@media(max-width:500px) {
+.wildlife-grid {grid-template-columns:1fr;}
+section {padding:50px 0;}
+.hero h1 {font-size:43px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="wrap nav">
+<a class="logo" href="index.html">
+<img src="Logo.png" alt="Safari with Geofrey">
+</a>
+
+<nav class="navlinks">
+<a href="index.html">Home</a>
+<a href="packages.html">Safari Packages</a>
+<a href="destinations.html">Destinations</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+<div class="wrap hero-content">
+<div class="eyebrow">Discover Tanzania's Wilderness</div>
+
+<h1>Serengeti National Park</h1>
+
+<p>
+Experience the endless plains of Africa, extraordinary wildlife,
+magnificent landscapes and the world-famous Great Wildebeest Migration.
+Welcome to one of the greatest safari destinations on Earth.
+</p>
+
+<a class="btn primary"
+href="https://wa.me/255680157188?text=Jambo%20Geofrey%2C%20I%20would%20love%20to%20experience%20the%20Serengeti.">
+Plan Your Serengeti Safari
+</a>
+
+<a class="btn outline" href="packages.html">
+Explore Safari Packages
+</a>
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+<section>
+<div class="wrap intro-grid">
+
+<div>
+<div class="kicker">About the destination</div>
+<h2>Welcome to the Endless Plains</h2>
+
+<p>
+Located in northern Tanzania, Serengeti National Park is one of Africa's
+most celebrated wildlife destinations. Its name comes from the Maasai
+word "Siringet", meaning endless plains.
+</p>
+
+<p>
+Covering approximately 14,763 square kilometres, the park protects
+vast grasslands, open savannahs, woodlands, rocky kopjes and river
+ecosystems. Every landscape offers a different opportunity to discover
+the wonders of African wildlife.
+</p>
+
+<p>
+Whether you dream of watching lions in their natural habitat,
+photographing elephants or witnessing thousands of wildebeest moving
+across the plains, Serengeti offers unforgettable safari experiences.
+</p>
+</div>
+
+<img src="Lion-2.jpg" alt="Wild lion in Serengeti National Park">
+
+</div>
+</section>
+
+<!-- QUICK FACTS -->
+<section class="stats">
+<div class="wrap">
+
+<div class="section-head">
+<h2 style="color:white;">Serengeti at a Glance</h2>
+<p style="color:#dbe4dd;">
+A remarkable wilderness filled with extraordinary natural treasures.
+</p>
+</div>
+
+<div class="stats-grid">
+
+<div class="stat">
+<strong>14,763</strong>
+<span>Square kilometres</span>
+</div>
+
+<div class="stat">
+<strong>70+</strong>
+<span>Large mammal species</span>
+</div>
+
+<div class="stat">
+<strong>500+</strong>
+<span>Recorded bird species</span>
+</div>
+
+<div class="stat">
+<strong>1951</strong>
+<span>Year established</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WILDLIFE -->
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">Wildlife encounters</div>
+<h2>A Paradise for Wildlife Lovers</h2>
+
+<p>
+Serengeti is home to an extraordinary variety of animals.
+From powerful predators to enormous herds of grazing wildlife,
+every game drive brings the possibility of a remarkable encounter.
+</p>
+</div>
+
+<div class="wildlife-grid">
+
+<div class="wildlife-card">
+<img src="Lion-2.jpg" alt="Lion in Serengeti">
+<div>
+<h3>The Big Cats</h3>
+<p>
+Discover lions, leopards and cheetahs hunting, resting and raising
+their young across the African plains.
+</p>
+</div>
+</div>
+
+<div class="wildlife-card">
+<img src="Elephant-2.jpg" alt="African elephants">
+<div>
+<h3>Elephants</h3>
+<p>
+Observe magnificent African elephants moving through woodlands
+and open savannah landscapes.
+</p>
+</div>
+</div>
+
+<div class="wildlife-card">
+<img src="Cheetah-2.jpg" alt="Cheetah in Serengeti">
+<div>
+<h3>Cheetahs</h3>
+<p>
+Watch one of Africa's fastest land animals scanning the plains
+for its next opportunity to hunt.
+</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MIGRATION -->
+<section class="migration">
+<div class="wrap">
+
+<div class="kicker">Nature's greatest spectacle</div>
+<h2>The Great Wildebeest Migration</h2>
+
+<p>
+The Great Migration is one of the most extraordinary wildlife
+events in the world. More than one million wildebeest, together
+with hundreds of thousands of zebras and gazelles, move through
+the Serengeti ecosystem in search of fresh grazing and water.
+</p>
+
+<p>
+The migration changes location throughout the year. The southern
+plains are famous for the calving season, while the northern
+Serengeti is well known for dramatic Mara River crossings.
+</p>
+
+<img src="wildebeest.jpg"
+alt="Wildebeest during the Great Migration in Serengeti">
+
+</div>
+</section>
+
+<!-- BIRDS AND VEGETATION -->
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">Nature and ecosystems</div>
+<h2>Birdlife, Plants and Landscapes</h2>
+
+<p>
+Serengeti is not only about large mammals. Its different habitats
+support a fascinating diversity of birds and plant life.
+</p>
+</div>
+
+<div class="info-grid">
+
+<div class="info-card">
+<h3>Birdlife</h3>
+<p>
+With more than 500 recorded bird species, Serengeti is an
+excellent destination for birdwatchers and photographers.
+</p>
+<ul>
+<li>Ostriches</li>
+<li>Secretary birds</li>
+<li>Kori bustards</li>
+<li>Eagles and vultures</li>
+<li>Storks and colourful smaller birds</li>
+</ul>
+</div>
+
+<div class="info-card">
+<h3>Vegetation and Plants</h3>
+<p>
+The park contains several natural habitats, including:
+</p>
+<ul>
+<li>Short-grass and long-grass plains</li>
+<li>Acacia and other woodland vegetation</li>
+<li>Riverine forests</li>
+<li>Rocky kopjes and surrounding vegetation</li>
+<li>Seasonal grasslands and wetland habitats</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GETTING THERE -->
+<section class="journey">
+<div class="wrap">
+
+<div class="kicker" style="color:#f2c8a8;">
+Plan Your Journey
+</div>
+
+<h2>How to Get to Serengeti</h2>
+
+<p style="color:#e1e9e3;">
+Serengeti can be reached by road or by scheduled and charter
+light aircraft from Arusha and other safari destinations.
+Your best option depends on your itinerary and the area of
+the park you want to explore.
+</p>
+
+<div class="journey-grid">
+
+<div class="journey-card">
+<h3>By Road from Arusha</h3>
+
+<p>
+The journey to Naabi Hill Gate is approximately 254 km
+and usually takes around 6–7 hours by road.
+</p>
+
+<p>
+Reaching Seronera in Central Serengeti requires additional
+driving, bringing the total journey to approximately
+7–8 hours, depending on road conditions and stops.
+</p>
+</div>
+
+<div class="journey-card">
+<h3>By Air from Arusha</h3>
+
+<p>
+Flying is a convenient alternative for travellers
+who want to save time.
+</p>
+
+<p>
+A light aircraft flight to a suitable Serengeti airstrip
+typically takes around 45–60 minutes, depending on
+the departure point, destination and routing.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- BEST TIME -->
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">When to visit</div>
+<h2>The Best Time to Visit Serengeti</h2>
+
+<p>
+Serengeti is a year-round safari destination. However,
+different seasons offer different wildlife experiences.
+</p>
+</div>
+
+<div class="info-grid">
+
+<div class="info-card">
+<h3>December – March</h3>
+<p>
+The southern Serengeti and Ndutu area are famous for
+the wildebeest calving season. January and February
+are particularly popular for witnessing newborn calves
+and predator activity.
+</p>
+</div>
+
+<div class="info-card">
+<h3>June – October</h3>
+<p>
+The dry season offers excellent wildlife viewing.
+The western and northern areas become especially
+interesting as migration herds move through the ecosystem.
+</p>
+</div>
+
+<div class="info-card">
+<h3>July – October</h3>
+<p>
+The northern Serengeti is well known for possible
+Mara River crossing experiences. The timing and
+location of crossings are unpredictable.
+</p>
+</div>
+
+<div class="info-card">
+<h3>November</h3>
+<p>
+The short rains often encourage wildlife to move
+towards fresh grazing areas. It can be a beautiful
+time to explore the changing landscapes.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WHY GEOFREY -->
+<section class="migration">
+<div class="wrap intro-grid">
+
+<div>
+<div class="kicker">Experience Tanzania with a local guide</div>
+<h2>Discover Serengeti with Geofrey</h2>
+
+<p>
+A memorable safari is about more than simply seeing animals.
+It is about understanding wildlife behaviour, discovering
+beautiful landscapes and enjoying every moment in the bush.
+</p>
+
+<p>
+With Safari with Geofrey, you can discuss your preferred
+travel dates, migration season, accommodation style,
+photography interests and safari budget before planning
+your adventure.
+</p>
+
+<a class="btn primary"
+href="https://wa.me/255680157188?text=Jambo%20Geofrey%2C%20please%20help%20me%20plan%20my%20Serengeti%20safari.">
+Talk to Geofrey
+</a>
+</div>
+
+<img src="Geofrey.jpg" alt="Geofrey, your local Tanzania safari guide">
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<div class="wrap">
+
+<div class="kicker">Your African adventure awaits</div>
+
+<h2>Ready to Experience the Magic of Serengeti?</h2>
+
+<p>
+Let us help you create a personalised Tanzania safari
+filled with incredible wildlife encounters, beautiful
+landscapes and unforgettable memories.
+</p>
+
+<a class="btn primary"
+href="https://wa.me/255680157188?text=Jambo%20Geofrey%2C%20I%20am%20interested%20in%20a%20Serengeti%20safari.">
+Plan Your Safari on WhatsApp
+</a>
+
+<a class="btn" style="background:var(--green);color:white;"
+href="index.html">
+Back to Home
+</a>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<strong>SAFARI WITH GEOFREY</strong>
+<p>Discover the Wild Heart of Tanzania</p>
+<p>WhatsApp: +255 680 157 188</p>
+<p>www.safariwithgeofrey.com</p>
+<p>© 2026 Safari with Geofrey. Tanzania.</p>
+</div>
+</footer>
+
+</body>
+</html>
