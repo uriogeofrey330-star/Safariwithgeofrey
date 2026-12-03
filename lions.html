@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Discover African lions in Tanzania with Safari with Geofrey. Explore authentic lion photography and unforgettable Serengeti safari experiences.">
+
+<title>African Lions in Tanzania | Safari with Geofrey</title>
+
+<link rel="icon" type="image/png" href="Logo.png">
+
+<style>
+:root {
+--green:#173d32;
+--clay:#b85d3d;
+--cream:#f7f5ef;
+--ink:#1d2924;
+}
+
+* {box-sizing:border-box;}
+
+body {
+margin:0;
+font-family:Arial,sans-serif;
+background:var(--cream);
+color:var(--ink);
+line-height:1.7;
+}
+
+.wrap {
+width:min(1120px,92%);
+margin:auto;
+}
+
+.topbar {
+background:var(--green);
+color:white;
+padding:9px 0;
+font-size:14px;
+}
+
+.topbar .wrap {
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:10px;
+}
+
+header {
+background:white;
+border-bottom:1px solid #e8e6df;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+.nav {
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:15px;
+padding:12px 0;
+}
+
+.brand img {
+height:55px;
+width:auto;
+}
+
+.navlinks {
+display:flex;
+gap:17px;
+flex-wrap:wrap;
+}
+
+.navlinks a {
+text-decoration:none;
+color:var(--green);
+font-weight:700;
+font-size:14px;
+}
+
+.navlinks a:hover {
+color:var(--clay);
+}
+
+.menu {
+display:none;
+background:var(--green);
+color:white;
+border:0;
+padding:9px 13px;
+border-radius:6px;
+}
+
+.hero {
+min-height:440px;
+background:
+linear-gradient(rgba(10,30,22,.55),rgba(10,30,22,.72)),
+url('Serengeti-Lion.jpg') center/cover;
+display:flex;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero-content {
+padding:70px 0;
+}
+
+.hero h1 {
+font-size:clamp(38px,6vw,65px);
+line-height:1.1;
+margin:12px 0;
+}
+
+.hero p {
+max-width:700px;
+margin:15px auto;
+font-size:18px;
+}
+
+.kicker {
+color:#e7b28f;
+font-weight:bold;
+letter-spacing:3px;
+text-transform:uppercase;
+}
+
+.btn {
+display:inline-block;
+background:var(--clay);
+color:white;
+text-decoration:none;
+padding:13px 22px;
+border-radius:6px;
+font-weight:bold;
+margin-top:18px;
+}
+
+section {
+padding:65px 0;
+}
+
+.section-head {
+text-align:center;
+max-width:750px;
+margin:0 auto 35px;
+}
+
+.section-head h2 {
+color:var(--green);
+font-size:32px;
+margin-bottom:10px;
+}
+
+.intro {
+max-width:850px;
+margin:auto;
+text-align:center;
+}
+
+.gallery {
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:20px;
+margin-top:35px;
+}
+
+.photo {
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+cursor:pointer;
+}
+
+.photo img {
+width:100%;
+height:300px;
+object-fit:cover;
+display:block;
+transition:transform .4s;
+}
+
+.photo:hover img {
+transform:scale(1.04);
+}
+
+.photo h3 {
+color:var(--green);
+padding:12px 16px;
+margin:0;
+}
+
+.experience {
+background:#e9eee7;
+}
+
+.experience-box {
+background:var(--green);
+color:white;
+padding:35px;
+border-radius:14px;
+text-align:center;
+}
+
+.experience-box h2 {
+font-size:30px;
+}
+
+.experience-box p {
+color:#e1e9e3;
+}
+
+.lightbox {
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.94);
+z-index:100;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+.lightbox img {
+max-width:95%;
+max-height:85vh;
+object-fit:contain;
+}
+
+.close {
+position:absolute;
+top:15px;
+right:25px;
+color:white;
+font-size:38px;
+cursor:pointer;
+}
+
+footer {
+background:#102b23;
+color:white;
+padding:30px 0;
+text-align:center;
+}
+
+footer p {
+margin:5px;
+}
+
+@media(max-width:800px) {
+.nav {flex-wrap:wrap;}
+.menu {display:block;}
+.navlinks {
+display:none;
+width:100%;
+flex-direction:column;
+}
+.navlinks.open {display:flex;}
+.gallery {grid-template-columns:1fr;}
+.photo img {height:260px;}
+.hero {min-height:370px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<div class="wrap">
+<span>Tanzania • Local Safari Guide</span>
+<span>WhatsApp: +255 680 157 188</span>
+</div>
+</div>
+
+<header>
+<div class="wrap nav">
+
+<a class="brand" href="index.html">
+<img src="Logo.png" alt="Safari with Geofrey Logo">
+</a>
+
+<button class="menu" id="menuBtn">Menu ☰</button>
+
+<nav class="navlinks" id="navlinks">
+<a href="index.html">Home</a>
+<a href="packages.html">Safari Packages</a>
+<a href="destinations.html">Destinations</a>
+<a href="gallery.html">Gallery</a>
+<a href="videos.html">Safari Videos</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<main>
+
+<div class="hero">
+<div class="wrap hero-content">
+<div class="kicker">Wildlife of Tanzania</div>
+<h1>African Lions</h1>
+<p>
+Discover the power, beauty and fascinating behaviour
+of Africa's lions in their natural habitat.
+Experience unforgettable wildlife encounters
+across Tanzania with Safari with Geofrey.
+</p>
+<a class="btn" href="https://wa.me/255680157188">
+Plan Your Lion Safari
+</a>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<h2>The Kings of the African Savannah</h2>
+<p>
+An unforgettable wildlife encounter in Tanzania.
+</p>
+</div>
+
+<div class="intro">
+<p>
+Lions are among Africa's most iconic predators.
+Watching them in the wild is one of the most memorable
+experiences of a Tanzania safari.
+
+From powerful males resting beneath acacia trees
+to lionesses caring for their cubs, every encounter
+offers a special glimpse into the lives of these
+remarkable animals.
+
+The Serengeti is one of the most famous places
+in Africa to experience lions in their natural environment.
+</p>
+</div>
+
+<div class="gallery">
+
+<div class="photo" onclick="openImage(this)">
+<img src="Lion.jpg" alt="African lion in Tanzania">
+<h3>African Lion</h3>
+</div>
+
+<div class="photo" onclick="openImage(this)">
+<img src="Lion-2.jpg" alt="Lion in the Serengeti">
+<h3>Lions of the Serengeti</h3>
+</div>
+
+<div class="photo" onclick="openImage(this)">
+<img src="Lion-3.jpg" alt="Wild lion in Tanzania">
+<h3>Wildlife Encounters</h3>
+</div>
+
+<div class="photo" onclick="openImage(this)">
+<img src="Serengeti-Lion.jpg" alt="Serengeti lion photography">
+<h3>Life in the Wild</h3>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="experience">
+<div class="wrap">
+<div class="experience-box">
+<h2>Experience Lions in Tanzania</h2>
+<p>
+Join Safari with Geofrey and discover Tanzania's
+incredible wildlife through authentic safari experiences.
+Let us help you plan your next adventure.
+</p>
+<a class="btn" href="https://wa.me/255680157188?text=Jambo%20Geofrey%2C%20I%20would%20love%20to%20experience%20lions%20in%20Tanzania.">
+Contact Geofrey on WhatsApp
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+<span class="close">&times;</span>
+<img id="lightboxImg" src="" alt="Lion wildlife photograph">
+</div>
+
+<footer>
+<p><strong>SAFARI WITH GEOFREY</strong></p>
+<p>Discover the Wild Heart of Tanzania</p>
+<p>WhatsApp: +255 680 157 188</p>
+<p>Email: uriogeofrey330@gmail.com</p>
+<p>© 2026 Safari with Geofrey. All rights reserved.</p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const nav = document.getElementById('navlinks');
+
+menuBtn.addEventListener('click', () => {
+nav.classList.toggle('open');
+});
+
+function openImage(element) {
+const image = element.querySelector('img');
+document.getElementById('lightboxImg').src = image.src;
+document.getElementById('lightbox').style.display = 'flex';
+}
+
+function closeImage() {
+document.getElementById('lightbox').style.display = 'none';
+}
+
+document.addEventListener('keydown', function(event) {
+if(event.key === 'Escape') closeImage();
+});
+</script>
+
+</body>
+</html>
