@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leopards in Tanzania | Safari with Geofrey</title>
+<meta name="description" content="Discover leopards in Tanzania with Safari with Geofrey. Experience unforgettable leopard sightings in Serengeti National Park and beyond.">
+<meta name="keywords" content="Leopards in Tanzania, Serengeti leopard safari, Tanzania wildlife safari, Safari with Geofrey">
+<meta name="author" content="Safari with Geofrey">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.safariwithgeofrey.com/leopards.html">
+<link rel="icon" href="Logo.png">
+<style>
+:root {
+  --green:#173d32;
+  --clay:#b85d3d;
+  --cream:#f7f5ef;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:#26332d;line-height:1.7}
+header{background:var(--green);padding:16px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{color:white;font-size:21px;font-weight:bold;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{min-height:430px;background:linear-gradient(#0008,#0008),url('leopard.jpg') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:50px 20px}
+.hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 12px}
+.hero p{font-size:18px;max-width:650px;margin:auto}
+.wrap{max-width:1100px;margin:auto;padding:55px 22px}
+h2{color:var(--green);font-size:30px;line-height:1.3}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:25px}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:12px;cursor:pointer;transition:transform .25s}
+.gallery img:hover{transform:scale(1.02)}
+.btn{display:inline-block;background:var(--clay);color:white;text-decoration:none;padding:13px 23px;border-radius:6px;margin:8px 5px;font-weight:bold}
+.btn.green{background:var(--green)}
+.cta{text-align:center;background:#e9e5da;padding:38px 20px;border-radius:12px}
+footer{background:var(--green);color:white;text-align:center;padding:25px 15px}
+footer a{color:white}
+#lightbox{display:none;position:fixed;inset:0;background:#000e;z-index:10;align-items:center;justify-content:center;padding:20px}
+#lightbox img{max-width:95%;max-height:90vh;object-fit:contain}
+#lightbox span{position:absolute;top:15px;right:25px;color:white;font-size:38px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="index.html">Safari with Geofrey</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="packages.html">Safaris</a>
+<a href="destinations.html">Destinations</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Leopards of Tanzania</h1>
+<p>Discover the beauty, mystery and incredible presence of one of Africa's most elusive big cats.</p>
+</div>
+</section>
+
+<main>
+<section class="wrap">
+<h2>The Elusive Leopard</h2>
+<p>
+The leopard is one of the most fascinating animals in Tanzania. Known for its beautiful spotted coat, strength and exceptional ability to climb trees, this magnificent big cat is often found resting on branches or moving quietly through the bush.
+</p>
+<p>
+The Serengeti is one of the best places to look for leopards. During a safari, you may be lucky enough to spot one resting in an acacia tree, walking through the grasslands or watching its surroundings from a rocky outcrop.
+</p>
+<p>
+Every leopard encounter is special. Join Safari with Geofrey and experience the excitement of searching for these remarkable cats in Tanzania's wild landscapes.
+</p>
+
+<h2>Leopard Photography</h2>
+<p>Enjoy a glimpse of the incredible leopard encounters found in Tanzania.</p>
+<div class="gallery">
+<img src="leopard.jpg" alt="Leopard in Tanzania" onclick="openLightbox(this.src)">
+</div>
+</section>
+
+<section class="wrap">
+<div class="cta">
+<h2>Ready for a Leopard Safari?</h2>
+<p>Let us plan your Tanzania safari and help you discover the amazing wildlife of the Serengeti.</p>
+<a class="btn" href="https://wa.me/255680157188?text=Hello%20Geofrey%2C%20I%20am%20interested%20in%20a%20Tanzania%20safari%20to%20see%20leopards.">Plan Your Safari on WhatsApp</a>
+<a class="btn green" href="gallery.html">Back to Wildlife Gallery</a>
+</div>
+</section>
+</main>
+
+<div id="lightbox" onclick="closeLightbox()">
+<span>&times;</span>
+<img id="lightbox-image" src="" alt="Leopard photograph">
+</div>
+
+<footer>
+<p><strong>Safari with Geofrey</strong></p>
+<p>Discover Tanzania. Experience the Wild.</p>
+<p>WhatsApp: +255 680 157 188 | Email: <a href="mailto:uriogeofrey330@gmail.com">uriogeofrey330@gmail.com</a></p>
+<p><a href="index.html">Home</a> | <a href="gallery.html">Wildlife Gallery</a></p>
+<p>&copy; 2026 Safari with Geofrey. All rights reserved.</p>
+</footer>
+
+<script>
+function openLightbox(src){
+ document.getElementById('lightbox-image').src=src;
+ document.getElementById('lightbox').style.display='flex';
+}
+function closeLightbox(){
+ document.getElementById('lightbox').style.display='none';
+}
+</script>
+</body>
+</html>
