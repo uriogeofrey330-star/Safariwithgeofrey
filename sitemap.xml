@@ -3,30 +3,67 @@
 
   <url>
     <loc>https://www.safariwithgeofrey.com/</loc>
-  </url>
-
-  <url>
-    <loc>https://www.safariwithgeofrey.com/about.html</loc>
+    <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://www.safariwithgeofrey.com/packages.html</loc>
+    <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.safariwithgeofrey.com/destinations.html</loc>
+    <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://www.safariwithgeofrey.com/gallery.html</loc>
-  </url>
-
-  <url>
-    <loc>https://www.safariwithgeofrey.com/videos.html</loc>
+    <loc>https://www.safariwithgeofrey.com/about.html</loc>
+    <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://www.safariwithgeofrey.com/contact.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/gallery.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/videos.html</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/lions.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/elephants.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/leopards.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/cheetahs.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/great-migration.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.safariwithgeofrey.com/other-wildlife.html</loc>
+    <priority>0.8</priority>
   </url>
 
 </urlset>
