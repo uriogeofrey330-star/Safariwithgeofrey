@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ngorongoro Crater Safari Tanzania | Safari with Geofrey</title>
+
+<meta name="description" content="Discover Ngorongoro Crater in Tanzania with local safari guide Geofrey. Experience the Big Five, black rhinos, elephants and breathtaking wildlife landscapes.">
+
+<meta name="keywords" content="Ngorongoro Crater Safari, Ngorongoro Tanzania, Ngorongoro wildlife, Big Five safari, Tanzania safari guide">
+
+<meta name="author" content="Safari with Geofrey">
+
+<link rel="canonical" href="https://www.safariwithgeofrey.com/ngorongoro.html">
+
+<meta name="theme-color" content="#183b2b">
+
+<style>
+:root {
+  --green: #183b2b;
+  --deep: #10271d;
+  --earth: #bd8051;
+  --cream: #f5f3ed;
+  --text: #26352c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: #fff;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.wrap {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+  background: var(--deep);
+  color: white;
+  padding: 15px 0;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: white;
+}
+
+.logo span {
+  color: #d5a477;
+}
+
+.nav-links {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 14px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(8,24,16,.82), rgba(8,24,16,.22)),
+    linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.25)),
+    url("Rhino.jpg") center 45% / cover no-repeat;
+}
+
+.hero-content {
+  max-width: 720px;
+  padding: 100px 0;
+}
+
+.eyebrow {
+  color: #e6bd91;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.08;
+  margin: 20px 0;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 620px;
+  color: #f0eee8;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--earth);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #a66c3e;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid white;
+  margin-left: 10px;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 80px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 42px;
+}
+
+.section-heading small {
+  color: #a66c3e;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  color: var(--green);
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #68736c;
+}
+
+/* INTRO */
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.intro-text h2 {
+  font-size: 36px;
+  color: var(--green);
+  line-height: 1.2;
+  margin: 12px 0 20px;
+}
+
+.intro-image {
+  height: 390px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.intro-image img {
+  height: 100%;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.fact {
+  background: var(--cream);
+  padding: 17px;
+  border-radius: 6px;
+}
+
+.fact strong {
+  display: block;
+  color: var(--green);
+  font-size: 20px;
+}
+
+.fact span {
+  font-size: 12px;
+  color: #68736c;
+}
+
+/* WILDLIFE */
+
+.wildlife {
+  background: var(--cream);
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.animal-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px rgba(0,0,0,.06);
+}
+
+.animal-card img {
+  height: 230px;
+  transition: transform .4s;
+}
+
+.animal-card:hover img {
+  transform: scale(1.04);
+}
+
+.animal-card div {
+  padding: 19px;
+}
+
+.animal-card h3 {
+  color: var(--green);
+  margin-bottom: 7px;
+  font-size: 19px;
+}
+
+.animal-card p {
+  color: #68736c;
+  font-size: 14px;
+}
+
+/* BIG FIVE */
+
+.big-five {
+  background: var(--green);
+  color: white;
+  text-align: center;
+}
+
+.big-five h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.big-five p {
+  color: #d8e0d9;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.big-five-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.big-five-list span {
+  border: 1px solid rgba(255,255,255,.35);
+  padding: 10px 19px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+/* EXPERIENCES */
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.experience-card {
+  padding: 27px;
+  background: var(--cream);
+  border-radius: 7px;
+}
+
+.experience-card h3 {
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+/* SEASONS */
+
+.seasons {
+  background: #f7f6f1;
+}
+
+.season-box {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-left: 5px solid var(--earth);
+  border-radius: 5px;
+}
+
+/* CTA */
+
+.cta {
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(12,35,24,.88), rgba(12,35,24,.88)),
+    url("Rhino.jpg") center / cover;
+}
+
+.cta h2 {
+  font-size: clamp(30px, 5vw, 45px);
+  margin-bottom: 15px;
+}
+
+.cta p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #e4e9e4;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0c1d15;
+  color: #d6ded8;
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 13px;
+}
+
+footer a {
+  color: #e3b88e;
+}
+
+@media(max-width: 850px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .animal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 520px;
+  }
+}
+
+@media(max-width: 520px) {
+  .nav-inner {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    min-height: 500px;
+    background-position: 58% center;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 12px 17px;
+    font-size: 14px;
+  }
+
+  .btn-outline {
+    margin: 10px 0 0;
+  }
+
+  .facts {
+    grid-template-columns: 1fr;
+  }
+
+  .animal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .animal-card img {
+    height: 260px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo">SAFARI WITH <span>GEOFREY</span></a>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="packages.html">Safari Packages</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-content">
+      <div class="eyebrow">Discover Northern Tanzania</div>
+      <h1>Explore the Wonder of Ngorongoro Crater</h1>
+      <p>
+        Experience one of Africa's most remarkable wildlife destinations,
+        where dramatic landscapes and extraordinary wildlife come together
+        in the heart of Tanzania.
+      </p>
+      <a class="btn" href="https://wa.me/255680157188">Plan Your Ngorongoro Safari</a>
+      <a class="btn btn-outline" href="#wildlife">Discover Wildlife</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap intro-grid">
+
+    <div class="intro-text">
+      <div class="eyebrow">A Natural Wonder</div>
+      <h2>Welcome to Ngorongoro Crater, Tanzania</h2>
+
+      <p>
+        Located in northern Tanzania, the Ngorongoro Conservation Area
+        is home to the spectacular Ngorongoro Crater, one of the world's
+        largest intact volcanic calderas.
+      </p>
+
+      <p>
+        The crater was formed when a massive volcano collapsed millions
+        of years ago. Today, its green grasslands, forests, lakes and
+        open plains create a remarkable habitat for wildlife.
+      </p>
+
+      <p>
+        The destination is approximately 180 kilometres from Arusha.
+        The road journey usually takes around 3–4 hours, depending on
+        the route and road conditions.
+      </p>
+
+      <div class="facts">
+        <div class="fact">
+          <strong>260 km²</strong>
+          <span>Approximate crater floor area</span>
+        </div>
+        <div class="fact">
+          <strong>19 km</strong>
+          <span>Approximate crater width</span>
+        </div>
+        <div class="fact">
+          <strong>UNESCO</strong>
+          <span>World Heritage Site</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="intro-image">
+      <img src="ngorongoro-black-rhino.jpg"
+           alt="Black rhinoceros in Ngorongoro Conservation Area">
+    </div>
+
+  </div>
+</section>
+
+<section class="wildlife" id="wildlife">
+  <div class="wrap">
+
+    <div class="section-heading">
+      <small>Wildlife Encounters</small>
+      <h2>Discover Ngorongoro's Wildlife</h2>
+      <p>
+        The crater supports a rich variety of wildlife.
+        Enjoy memorable game drives and discover some of Tanzania's
+        most iconic animals.
+      </p>
+    </div>
+
+    <div class="animal-grid">
+
+      <article class="animal-card">
+        <img src="ngorongoro-giraffes.jpg"
+             alt="Giraffes in Tanzania">
+        <div>
+          <h3>African Giraffe</h3>
+          <p>
+            Giraffes are among Tanzania's most recognizable animals.
+            They are commonly seen in the wider conservation area,
+            although they are not regular residents of the crater floor.
+          </p>
+        </div>
+      </article>
+
+      <article class="animal-card">
+        <img src="ngorongoro-elephants.jpg"
+             alt="African elephants in Ngorongoro">
+        <div>
+          <h3>African Elephant</h3>
+          <p>
+            Large bull elephants are among the memorable animals
+            visitors may encounter around the crater's forests and
+            grasslands.
+          </p>
+        </div>
+      </article>
+
+      <article class="animal-card">
+        <img src="ngorongoro-buffalo.jpg"
+             alt="African buffalo in Tanzania">
+        <div>
+          <h3>African Buffalo</h3>
+          <p>
+            Powerful and impressive, African buffalo often gather
+            in herds across the crater's open grasslands.
+          </p>
+        </div>
+      </article>
+
+      <article class="animal-card">
+        <img src="ngorongoro-black-rhino.jpg"
+             alt="Endangered black rhinoceros in Ngorongoro">
+        <div>
+          <h3>Black Rhinoceros</h3>
+          <p>
+            Ngorongoro is one of the important places in Tanzania
+            to look for the endangered black rhinoceros.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="big-five">
+  <div class="wrap">
+    <div class="eyebrow">The Famous African Five</div>
+    <h2>Experience the Big Five</h2>
+
+    <p>
+      Ngorongoro is famous for its remarkable wildlife viewing.
+      Visitors may have opportunities to look for all five iconic
+      African animals, although sightings can never be guaranteed.
+    </p>
+
+    <div class="big-five-list">
+      <span>African Lion</span>
+      <span>African Elephant</span>
+      <span>African Buffalo</span>
+      <span>Black Rhinoceros</span>
+      <span>African Leopard</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+
+    <div class="section-heading">
+      <small>Explore and Experience</small>
+      <h2>Things to Do in Ngorongoro</h2>
+      <p>
+        Make the most of your visit with unforgettable experiences
+        in this extraordinary conservation area.
+      </p>
+    </div>
+
+    <div class="experience-grid">
+
+      <div class="experience-card">
+        <h3>Wildlife Game Drives</h3>
+        <p>
+          Explore the crater floor with an experienced safari guide
+          and search for lions, elephants, buffaloes, rhinos,
+          zebras, wildebeest and many other animals.
+        </p>
+      </div>
+
+      <div class="experience-card">
+        <h3>Wildlife Photography</h3>
+        <p>
+          Capture unforgettable wildlife moments and dramatic
+          landscapes, from open grasslands to the beautiful
+          crater walls.
+        </p>
+      </div>
+
+      <div class="experience-card">
+        <h3>Bird Watching</h3>
+        <p>
+          Discover a variety of birdlife around the crater,
+          including flamingos, ostriches, crowned cranes
+          and other fascinating species.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="seasons">
+  <div class="wrap">
+
+    <div class="section-heading">
+      <small>Plan Your Visit</small>
+      <h2>Best Time to Visit Ngorongoro</h2>
+      <p>
+        Ngorongoro is a year-round safari destination.
+        Each season offers a different atmosphere and experience.
+      </p>
+    </div>
+
+    <div class="season-box">
+      <h3>June to October – Dry Season</h3>
+      <p>
+        The dry season is popular for wildlife viewing.
+        Shorter grass and clearer conditions can make it easier
+        to spot animals across the crater floor.
+      </p>
+
+      <br>
+
+      <h3>November to May – Green Season</h3>
+      <p>
+        The landscape becomes greener and more scenic.
+        This period can offer beautiful photography conditions,
+        fresh vegetation and rewarding bird watching.
+      </p>
+
+      <br>
+
+      <p>
+        Wildlife sightings and weather conditions vary throughout
+        the year. Your safari dates and interests can help determine
+        the best itinerary.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow">Your Tanzania Safari Starts Here</div>
+    <h2>Discover Ngorongoro with a Local Guide</h2>
+
+    <p>
+      Let us help you plan a memorable Tanzania safari.
+      Explore Ngorongoro, Serengeti and other incredible destinations
+      with Safari with Geofrey.
+    </p>
+
+    <a class="btn" href="https://wa.me/255680157188">
+      Contact Geofrey on WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Safari with Geofrey. All Rights Reserved.</p>
+  <p>
+    Tanzania Safari Experiences |
+    <a href="https://www.safariwithgeofrey.com/">Visit Our Website</a>
+  </p>
+  <p>WhatsApp: +255 680 157 188</p>
+</footer>
+
+</body>
+</html>
