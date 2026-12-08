@@ -1,1034 +1,319 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description" content="Explore Budget, Mid-Range and Luxury Tanzania Safari Packages with Safari with Geofrey. Discover Serengeti, Ngorongoro, Tarangire and unforgettable wildlife experiences.">
-
-  <title>Tanzania Safari Packages | Safari with Geofrey</title>
-
-  <link rel="canonical" href="https://www.safariwithgeofrey.com/packages.html">
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 25px;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #f7f4ec;
-      color: #263b32;
-      line-height: 1.7;
-    }
-
-    /* HEADER */
-
-    header {
-      background: #183b30;
-      color: white;
-      padding: 20px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    header h2 {
-      letter-spacing: 1px;
-      font-size: 21px;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-      transition: color .3s;
-    }
-
-    nav a:hover {
-      color: #e5a36b;
-    }
-
-    /* HERO - PRESERVED */
-
-    .hero {
-      background: linear-gradient(rgba(15,35,28,.72), rgba(15,35,28,.72)),
-      url('Warthog-1.jpg');
-      background-size: cover;
-      background-position: center;
-      color: white;
-      text-align: center;
-      padding: 100px 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(34px, 6vw, 54px);
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      max-width: 700px;
-      margin: auto;
-      font-size: 18px;
-    }
-
-    /* GENERAL SECTIONS */
-
-    .section {
-      padding: 70px 7%;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 32px;
-      color: #183b30;
-      margin-bottom: 12px;
-    }
-
-    .intro {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 45px;
-      color: #59645d;
-    }
-
-    /* SAFARI CATEGORY SECTION */
-
-    .category-section {
-      padding: 65px 7%;
-      background: #fff;
-    }
-
-    .category-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 25px;
-      margin-top: 40px;
-    }
-
-    .category-card {
-      background: #f7f4ec;
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 5px 20px rgba(0,0,0,.07);
-      transition: transform .3s, box-shadow .3s;
-    }
-
-    .category-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 28px rgba(0,0,0,.12);
-    }
-
-    .category-content {
-      padding: 22px;
-      text-align: center;
-    }
-
-    .category-content h3 {
-      font-size: 23px;
-      color: #183b30;
-      margin-bottom: 9px;
-    }
-
-    .category-content p {
-      color: #68736b;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .category-photos {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 3px;
-    }
-
-    .category-photos a {
-      display: block;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .category-photos img {
-      width: 100%;
-      height: 145px;
-      object-fit: cover;
-      display: block;
-      transition: transform .4s;
-    }
-
-    .category-photos a:hover img {
-      transform: scale(1.1);
-    }
-
-    .category-button {
-      display: inline-block;
-      background: #183b30;
-      color: white;
-      padding: 11px 23px;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      transition: background .3s;
-    }
-
-    .category-button:hover {
-      background: #a95f36;
-    }
-
-    /* PACKAGE GROUPS */
-
-    .package-group {
-      padding: 70px 7%;
-      scroll-margin-top: 20px;
-    }
-
-    .budget-group {
-      background: #f7f4ec;
-    }
-
-    .midrange-group {
-      background: #fff;
-    }
-
-    .luxury-group {
-      background: #f7f4ec;
-    }
-
-    .group-heading {
-      text-align: center;
-      max-width: 750px;
-      margin: 0 auto 38px;
-    }
-
-    .group-heading h2 {
-      font-size: 32px;
-      color: #183b30;
-      margin-bottom: 10px;
-    }
-
-    .group-heading p {
-      color: #68736b;
-    }
-
-    .group-label {
-      color: #a95f36;
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
-    /* PACKAGE CARDS */
-
-    .packages {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 27px;
-      align-items: stretch;
-    }
-
-    .card {
-      background: white;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 5px 20px rgba(0,0,0,.08);
-      transition: transform .3s, box-shadow .3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 28px rgba(0,0,0,.13);
-    }
-
-    .card > img {
-      width: 100%;
-      height: 225px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .card-content {
-      padding: 24px;
-    }
-
-    .card h3 {
-      color: #183b30;
-      margin-bottom: 12px;
-      font-size: 21px;
-      line-height: 1.4;
-    }
-
-    .card p {
-      color: #59645d;
-      font-size: 14px;
-    }
-
-    .card-tag {
-      display: inline-block;
-      background: #edf2ed;
-      color: #183b30;
-      padding: 5px 11px;
-      border-radius: 20px;
-      font-size: 11px;
-      font-weight: bold;
-      letter-spacing: .5px;
-      margin-bottom: 12px;
-    }
-
-    .price {
-      color: #a95f36 !important;
-      font-weight: bold;
-      font-size: 16px !important;
-      margin: 15px 0;
-    }
-
-    .card a,
-    .cta a {
-      display: inline-block;
-      background: #a95f36;
-      color: white;
-      padding: 11px 19px;
-      border-radius: 5px;
-      text-decoration: none;
-      margin-top: 12px;
-      font-weight: 600;
-      font-size: 14px;
-      transition: background .3s;
-    }
-
-    .card a:hover,
-    .cta a:hover {
-      background: #814326;
-    }
-
-    /* BUDGET ENQUIRY CARD */
-
-    .budget-enquiry {
-      background: #fff;
-      border-radius: 12px;
-      padding: 35px;
-      text-align: center;
-      box-shadow: 0 5px 20px rgba(0,0,0,.07);
-      max-width: 800px;
-      margin: auto;
-    }
-
-    .budget-enquiry h3 {
-      color: #183b30;
-      font-size: 24px;
-      margin-bottom: 12px;
-    }
-
-    .budget-enquiry p {
-      color: #59645d;
-      margin-bottom: 12px;
-    }
-
-    .budget-enquiry a {
-      display: inline-block;
-      background: #183b30;
-      color: white;
-      text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 5px;
-      margin-top: 15px;
-      font-weight: bold;
-    }
-
-    .budget-enquiry a:hover {
-      background: #a95f36;
-    }
-
-    /* PANORAMA ARUSHA EXPERIENCE */
-
-    .panorama-card {
-      position: relative;
-      overflow: hidden;
-      border-radius: 16px;
-      background: #ffffff;
-      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .panorama-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.16);
-    }
-
-    .panorama-card > img {
-      width: 100%;
-      height: 250px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .panorama-category {
-      color: #b56b36;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      margin-bottom: 10px;
-    }
-
-    .panorama-options {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 18px 0;
-    }
-
-    .panorama-options span {
-      background: #edf2ed;
-      color: #183b30;
-      padding: 9px 13px;
-      border-radius: 25px;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .panorama-card .card-content h3 {
-      color: #183b30;
-      margin-bottom: 12px;
-    }
-
-    .panorama-card .card-content > a {
-      display: inline-block;
-      color: #ffffff;
-      background: #183b30;
-      padding: 12px 20px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: background 0.3s ease;
-    }
-
-    .panorama-card .card-content > a:hover {
-      background: #b56b36;
-    }
-
-    /* CUSTOM SAFARI SECTION */
-
-    .custom {
-      background: #eae4d7;
-      text-align: center;
-      padding: 55px 7%;
-    }
-
-    .custom h2 {
-      color: #183b30;
-      margin-bottom: 12px;
-      font-size: 29px;
-    }
-
-    .custom p {
-      max-width: 760px;
-      margin: auto;
-    }
-
-    /* CALL TO ACTION */
-
-    .cta {
-      background: #183b30;
-      color: white;
-      text-align: center;
-      padding: 60px 20px;
-    }
-
-    .cta h2 {
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .cta p {
-      color: #e1e8e2;
-    }
-
-    .cta a {
-      background: #a95f36;
-      margin-top: 22px;
-    }
-
-    /* FOOTER */
-
-    footer {
-      background: #102a22;
-      color: white;
-      text-align: center;
-      padding: 28px 15px;
-      font-size: 14px;
-    }
-
-    footer p {
-      margin: 5px 0;
-    }
-
-    /* RESPONSIVE DESIGN */
-
-    @media (max-width: 900px) {
-      .category-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 12px;
-      }
-
-      .hero {
-        padding: 75px 18px;
-      }
-
-      .section,
-      .category-section,
-      .package-group {
-        padding: 50px 5%;
-      }
-
-      .category-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .category-photos img {
-        height: 120px;
-      }
-
-      .section-title,
-      .group-heading h2 {
-        font-size: 27px;
-      }
-
-      .packages {
-        grid-template-columns: 1fr;
-      }
-
-      .budget-enquiry {
-        padding: 25px 20px;
-      }
-    }
-
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore Budget, Mid-Range and Luxury Tanzania Safari Packages with Safari with Geofrey. Discover Serengeti, Ngorongoro, Tarangire and unforgettable wildlife experiences.">
+<title>Tanzania Safari Packages | Safari with Geofrey</title>
+<link rel="canonical" href="https://www.safariwithgeofrey.com/packages.html">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:25px}
+body{font-family:Arial,sans-serif;background:#f7f4ec;color:#263b32;line-height:1.7}
+
+header{background:#183b30;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+header h2{letter-spacing:1px;font-size:21px}
+nav{display:flex;flex-wrap:wrap;gap:15px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e5a36b}
+
+.hero{
+background:linear-gradient(rgba(15,35,28,.72),rgba(15,35,28,.72)),url('Warthog-1.jpg');
+background-size:cover;background-position:center;color:white;text-align:center;padding:100px 20px
+}
+.hero h1{font-size:clamp(34px,6vw,54px);margin-bottom:15px}
+.hero p{max-width:700px;margin:auto;font-size:18px}
+
+.section{padding:70px 7%}
+.section-title{text-align:center;font-size:32px;color:#183b30;margin-bottom:12px}
+.intro{text-align:center;max-width:760px;margin:0 auto 45px;color:#59645d}
+
+.category-section{padding:65px 7%;background:#fff}
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+.category-card{background:#f7f4ec;border-radius:14px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.07);transition:.3s}
+.category-card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.category-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.category-photos a{display:block;overflow:hidden}
+.category-photos img{width:100%;height:145px;object-fit:cover;display:block;transition:transform .4s}
+.category-photos a:hover img{transform:scale(1.1)}
+.category-content{text-align:center;padding:22px}
+.category-content h3{font-size:23px;color:#183b30;margin-bottom:9px}
+.category-content p{color:#68736b;font-size:14px;margin-bottom:18px}
+.category-button{display:inline-block;background:#183b30;color:white;padding:11px 23px;border-radius:5px;text-decoration:none;font-weight:600;font-size:14px}
+.category-button:hover{background:#a95f36}
+
+.package-group{padding:70px 7%;scroll-margin-top:20px}
+.budget-group,.luxury-group{background:#f7f4ec}
+.midrange-group{background:#fff}
+.group-heading{text-align:center;max-width:750px;margin:0 auto 38px}
+.group-heading h2{font-size:32px;color:#183b30;margin-bottom:10px}
+.group-heading p{color:#68736b}
+.group-label{color:#a95f36;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+
+.packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:27px;align-items:stretch}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08);transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(0,0,0,.13)}
+.card>img{width:100%;height:225px;object-fit:cover;display:block}
+.card-content{padding:24px}
+.card h3{color:#183b30;margin-bottom:12px;font-size:21px;line-height:1.4}
+.card p{color:#59645d;font-size:14px}
+.card-tag{display:inline-block;background:#edf2ed;color:#183b30;padding:5px 11px;border-radius:20px;font-size:11px;font-weight:bold;letter-spacing:.5px;margin-bottom:12px}
+.price{color:#a95f36!important;font-weight:bold;font-size:16px!important;margin:15px 0}
+.card a,.cta a{display:inline-block;background:#a95f36;color:white;padding:11px 19px;border-radius:5px;text-decoration:none;margin-top:12px;font-weight:600;font-size:14px}
+.card a:hover,.cta a:hover{background:#814326}
+
+.budget-enquiry{background:#fff;border-radius:12px;padding:35px;text-align:center;box-shadow:0 5px 20px rgba(0,0,0,.07);max-width:800px;margin:auto}
+.budget-enquiry h3{color:#183b30;font-size:24px;margin-bottom:12px}
+.budget-enquiry p{color:#59645d;margin-bottom:12px}
+.budget-enquiry a{display:inline-block;background:#183b30;color:white;text-decoration:none;padding:12px 24px;border-radius:5px;margin-top:15px;font-weight:bold}
+.budget-enquiry a:hover{background:#a95f36}
+
+.panorama-card{overflow:hidden;border-radius:16px;background:white;box-shadow:0 8px 25px rgba(0,0,0,.10);transition:.3s}
+.panorama-card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(0,0,0,.16)}
+.panorama-card>img{width:100%;height:250px;object-fit:cover;display:block}
+.panorama-category{color:#b56b36;font-size:12px;font-weight:700;letter-spacing:1.5px;margin-bottom:10px}
+.panorama-options{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.panorama-options span{background:#edf2ed;color:#183b30;padding:9px 13px;border-radius:25px;font-size:13px;font-weight:600}
+.panorama-card .card-content>a{background:#183b30}
+.panorama-card .card-content>a:hover{background:#b56b36}
+
+.custom{background:#eae4d7;text-align:center;padding:55px 7%}
+.custom h2{color:#183b30;margin-bottom:12px;font-size:29px}
+.custom p{max-width:760px;margin:auto}
+
+.cta{background:#183b30;color:white;text-align:center;padding:60px 20px}
+.cta h2{font-size:30px;margin-bottom:12px}
+.cta p{color:#e1e8e2}
+.cta a{background:#a95f36;margin-top:22px}
+
+footer{background:#102a22;color:white;text-align:center;padding:28px 15px;font-size:14px}
+footer p{margin:5px 0}
+
+@media(max-width:900px){
+.category-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center;gap:12px}
+.hero{padding:75px 18px}
+.section,.category-section,.package-group{padding:50px 5%}
+.category-grid{grid-template-columns:1fr}
+.category-photos img{height:120px}
+.section-title,.group-heading h2{font-size:27px}
+.packages{grid-template-columns:1fr}
+.budget-enquiry{padding:25px 20px}
+}
+</style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-
 <header>
-  <h2>SAFARI WITH GEOFREY</h2>
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="packages.html">Packages</a>
-    <a href="destinations.html">Destinations</a>
-    <a href="gallery.html">Gallery</a>
-    <a href="videos.html">Videos</a>
-    <a href="contact.html">Contact</a>
-  </nav>
+<h2>SAFARI WITH GEOFREY</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="packages.html">Packages</a>
+<a href="destinations.html">Destinations</a>
+<a href="gallery.html">Gallery</a>
+<a href="videos.html">Videos</a>
+<a href="contact.html">Contact</a>
+</nav>
 </header>
 
-
-<!-- HERO SECTION - ORIGINAL IMAGE AND TEXT PRESERVED -->
-
+<!-- HERO: Warthog-1.jpg PRESERVED -->
 <section class="hero">
-  <h1>Tanzania Safari Packages</h1>
-  <p>Discover the wild heart of Tanzania with unforgettable wildlife adventures, breathtaking landscapes and personal safari experiences.</p>
+<h1>Tanzania Safari Packages</h1>
+<p>Discover the wild heart of Tanzania with unforgettable wildlife adventures, breathtaking landscapes and personal safari experiences.</p>
 </section>
-
-
-<!-- INTRODUCTION -->
 
 <section class="section">
-
-  <h2 class="section-title">Explore Our Safari Packages</h2>
-
-  <p class="intro">
-    From short wildlife adventures to extended Great Migration journeys,
-    we create memorable Tanzania safaris designed around your interests,
-    travel dates and budget.
-    Experience Tanzania with a local guide who understands the wilderness.
-  </p>
-
+<h2 class="section-title">Explore Our Safari Packages</h2>
+<p class="intro">
+From short wildlife adventures to extended Great Migration journeys,
+we create memorable Tanzania safaris designed around your interests,
+travel dates and budget. Experience Tanzania with a local guide who understands the wilderness.
+</p>
 </section>
-
 
 <!-- SAFARI ACCOMMODATION CATEGORIES -->
-
 <section class="category-section" id="safari-styles">
+<h2 class="section-title">Choose Your Safari Experience</h2>
+<p class="intro">
+Whether you are looking for an affordable adventure, comfortable accommodation
+or an exclusive luxury escape, we have a Tanzania safari experience for you.
+</p>
 
-  <h2 class="section-title">Choose Your Safari Experience</h2>
+<div class="category-grid">
 
-  <p class="intro">
-    Whether you are looking for an affordable adventure, comfortable accommodation
-    or an exclusive luxury escape, we have a Tanzania safari experience for you.
-  </p>
+<div class="category-card">
+<div class="category-photos">
+<a href="#budget-packages"><img src="budget-tented-camp.jpg" alt="Budget safari tented camp" loading="lazy"></a>
+<a href="#budget-packages"><img src="budget-safari-lodge.jpg" alt="Budget safari lodge" loading="lazy"></a>
+<a href="#budget-packages"><img src="budget-camping.jpg" alt="Budget safari camping" loading="lazy"></a>
+</div>
+<div class="category-content">
+<h3>Budget Safari</h3>
+<p>Enjoy Tanzania's incredible wildlife and landscapes with affordable accommodation and memorable adventures.</p>
+<a class="category-button" href="#budget-packages">Explore Budget Safaris →</a>
+</div>
+</div>
 
-  <div class="category-grid">
+<div class="category-card">
+<div class="category-photos">
+<a href="#midrange-packages"><img src="midrange-tented-camp.jpg" alt="Mid-range safari tented camp" loading="lazy"></a>
+<a href="#midrange-packages"><img src="midrange-safari-lodge.jpg" alt="Mid-range safari lodge" loading="lazy"></a>
+<a href="#midrange-packages"><img src="midrange-lodge-pool.jpg" alt="Mid-range lodge swimming pool" loading="lazy"></a>
+</div>
+<div class="category-content">
+<h3>Mid-Range Safari</h3>
+<p>Experience the perfect balance of comfort, adventure and quality accommodation while exploring Tanzania.</p>
+<a class="category-button" href="#midrange-packages">Explore Mid-Range Safaris →</a>
+</div>
+</div>
 
-    <!-- BUDGET -->
+<div class="category-card">
+<div class="category-photos">
+<a href="#luxury-packages"><img src="luxury-tented-camp.jpg" alt="Luxury safari tented camp" loading="lazy"></a>
+<a href="#luxury-packages"><img src="luxury-safari-lodge.jpg" alt="Luxury safari lodge" loading="lazy"></a>
+<a href="#luxury-packages"><img src="luxury-lodge-pool.jpg" alt="Luxury safari lodge swimming pool" loading="lazy"></a>
+</div>
+<div class="category-content">
+<h3>Luxury Safari</h3>
+<p>Discover exclusive safari experiences, exceptional hospitality and beautiful luxury accommodation in the heart of Tanzania.</p>
+<a class="category-button" href="#luxury-packages">Explore Luxury Safaris →</a>
+</div>
+</div>
 
-    <div class="category-card">
-
-      <div class="category-photos">
-
-        <a href="#budget-packages" aria-label="Explore Budget Safari packages">
-          <img src="images/budget-tented-camp.jpg"
-               alt="Budget safari tented camp" loading="lazy">
-        </a>
-
-        <a href="#budget-packages" aria-label="Explore Budget Safari packages">
-          <img src="images/budget-safari-lodge.jpg"
-               alt="Budget safari lodge" loading="lazy">
-        </a>
-
-        <a href="#budget-packages" aria-label="Explore Budget Safari packages">
-          <img src="images/budget-camping.jpg"
-               alt="Budget safari camping" loading="lazy">
-        </a>
-
-      </div>
-
-      <div class="category-content">
-
-        <h3>Budget Safari</h3>
-
-        <p>
-          Enjoy Tanzania's incredible wildlife and landscapes
-          with affordable accommodation and memorable adventures.
-        </p>
-
-        <a class="category-button" href="#budget-packages">
-          Explore Budget Safaris →
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <!-- MID-RANGE -->
-
-    <div class="category-card">
-
-      <div class="category-photos">
-
-        <a href="#midrange-packages" aria-label="Explore Mid-Range Safari packages">
-          <img src="images/midrange-tented-camp.jpg"
-               alt="Mid-range safari tented camp" loading="lazy">
-        </a>
-
-        <a href="#midrange-packages" aria-label="Explore Mid-Range Safari packages">
-          <img src="images/midrange-safari-lodge.jpg"
-               alt="Mid-range safari lodge" loading="lazy">
-        </a>
-
-        <a href="#midrange-packages" aria-label="Explore Mid-Range Safari packages">
-          <img src="images/midrange-lodge-pool.jpg"
-               alt="Mid-range lodge swimming pool" loading="lazy">
-        </a>
-
-      </div>
-
-      <div class="category-content">
-
-        <h3>Mid-Range Safari</h3>
-
-        <p>
-          Experience the perfect balance of comfort, adventure
-          and quality accommodation while exploring Tanzania.
-        </p>
-
-        <a class="category-button" href="#midrange-packages">
-          Explore Mid-Range Safaris →
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <!-- LUXURY -->
-
-    <div class="category-card">
-
-      <div class="category-photos">
-
-        <a href="#luxury-packages" aria-label="Explore Luxury Safari packages">
-          <img src="images/luxury-tented-camp.jpg"
-               alt="Luxury safari tented camp" loading="lazy">
-        </a>
-
-        <a href="#luxury-packages" aria-label="Explore Luxury Safari packages">
-          <img src="images/luxury-safari-lodge.jpg"
-               alt="Luxury safari lodge" loading="lazy">
-        </a>
-
-        <a href="#luxury-packages" aria-label="Explore Luxury Safari packages">
-          <img src="images/luxury-lodge-pool.jpg"
-               alt="Luxury safari lodge swimming pool" loading="lazy">
-        </a>
-
-      </div>
-
-      <div class="category-content">
-
-        <h3>Luxury Safari</h3>
-
-        <p>
-          Discover exclusive safari experiences, exceptional hospitality
-          and beautiful luxury accommodation in the heart of Tanzania.
-        </p>
-
-        <a class="category-button" href="#luxury-packages">
-          Explore Luxury Safaris →
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
 </section>
 
-
-<!-- BUDGET SAFARI PACKAGES -->
-
+<!-- BUDGET -->
 <section class="package-group budget-group" id="budget-packages">
+<div class="group-heading">
+<p class="group-label">Affordable Adventures</p>
+<h2>Budget Safari Packages</h2>
+<p>Discover the beauty of Tanzania without stretching your travel budget. We create affordable safari experiences with carefully selected accommodation options.</p>
+</div>
 
-  <div class="group-heading">
-
-    <p class="group-label">Affordable Adventures</p>
-
-    <h2>Budget Safari Packages</h2>
-
-    <p>
-      Discover the beauty of Tanzania without stretching your travel budget.
-      We create affordable safari experiences with carefully selected
-      accommodation options.
-    </p>
-
-  </div>
-
-  <div class="budget-enquiry">
-
-    <h3>Your Affordable Tanzania Adventure Starts Here</h3>
-
-    <p>
-      Looking for a budget-friendly safari to Serengeti, Ngorongoro
-      or Tarangire? Tell us your travel dates, preferred destinations
-      and group size. We will prepare a safari itinerary that matches
-      your budget.
-    </p>
-
-    <p><strong>Flexible itineraries and customized quotations available.</strong></p>
-
-    <a href="https://wa.me/255680157188?text=Hello%20Geofrey%2C%20I%20am%20interested%20in%20a%20Budget%20Safari%20in%20Tanzania.">
-      Request a Budget Safari Quote →
-    </a>
-
-  </div>
-
+<div class="budget-enquiry">
+<h3>Your Affordable Tanzania Adventure Starts Here</h3>
+<p>Looking for a budget-friendly safari to Serengeti, Ngorongoro or Tarangire? Tell us your travel dates, preferred destinations and group size. We will prepare a safari itinerary that matches your budget.</p>
+<p><strong>Flexible itineraries and customized quotations available.</strong></p>
+<a href="https://wa.me/255680157188?text=Hello%20Geofrey%2C%20I%20am%20interested%20in%20a%20Budget%20Safari%20in%20Tanzania.">Request a Budget Safari Quote →</a>
+</div>
 </section>
 
-
-<!-- MID-RANGE SAFARI PACKAGES -->
-
+<!-- MID-RANGE -->
 <section class="package-group midrange-group" id="midrange-packages">
+<div class="group-heading">
+<p class="group-label">Comfort & Adventure</p>
+<h2>Mid-Range Safari Packages</h2>
+<p>Enjoy comfortable accommodation, excellent wildlife viewing and unforgettable experiences across Tanzania's most beautiful national parks.</p>
+</div>
 
-  <div class="group-heading">
-
-    <p class="group-label">Comfort & Adventure</p>
-
-    <h2>Mid-Range Safari Packages</h2>
-
-    <p>
-      Enjoy comfortable accommodation, excellent wildlife viewing
-      and unforgettable experiences across Tanzania's most beautiful
-      national parks.
-    </p>
-
-  </div>
-
-  <div class="packages">
-
-    <!-- 7 DAYS WILDLIFE -->
-
-    <div class="card">
-
-      <img src="Tanzania-Wildlife-Safari.jpg"
-           alt="Seven Days Tanzania Wildlife Safari"
-           loading="lazy">
-
-      <div class="card-content">
-
-        <span class="card-tag">7 DAYS / 6 NIGHTS</span>
-
-        <h3>7 Days Tanzania Wildlife Safari</h3>
-
-        <p>
-          Discover Tanzania's amazing wildlife and landscapes,
-          including Tarangire, Ngorongoro and the Serengeti.
-          Enjoy an unforgettable journey through some of Africa's
-          most remarkable wildlife destinations.
-        </p>
-
-        <p class="price">Custom quotation available</p>
-
-        <a href="7-days-tanzania-wildlife-safari.html">
-          View Details →
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-
+<div class="packages">
+<div class="card">
+<img src="Tanzania-Wildlife-Safari.jpg" alt="Seven Days Tanzania Wildlife Safari" loading="lazy">
+<div class="card-content">
+<span class="card-tag">7 DAYS / 6 NIGHTS</span>
+<h3>7 Days Tanzania Wildlife Safari</h3>
+<p>Discover Tanzania's amazing wildlife and landscapes, including Tarangire, Ngorongoro and the Serengeti. Enjoy an unforgettable journey through some of Africa's most remarkable wildlife destinations.</p>
+<p class="price">Custom quotation available</p>
+<a href="7-days-tanzania-wildlife-safari.html">View Details →</a>
+</div>
+</div>
+</div>
 </section>
 
-
-<!-- LUXURY SAFARI PACKAGES -->
-
+<!-- LUXURY -->
 <section class="package-group luxury-group" id="luxury-packages">
+<div class="group-heading">
+<p class="group-label">Exclusive Safari Experiences</p>
+<h2>Luxury Safari Packages</h2>
+<p>Experience Tanzania in style with exceptional wildlife encounters, unforgettable moments and carefully selected premium accommodation.</p>
+</div>
 
-  <div class="group-heading">
+<div class="packages">
 
-    <p class="group-label">Exclusive Safari Experiences</p>
+<div class="card">
+<img src="Serengeti-Honeymoon.jpg" alt="Serengeti Honeymoon Safari" loading="lazy">
+<div class="card-content">
+<span class="card-tag">3 DAYS / 2 NIGHTS</span>
+<h3>3 Days Serengeti Honeymoon Safari</h3>
+<p>Enjoy a romantic safari from Zanzibar to Serengeti, with unforgettable wildlife viewing and a hot-air balloon experience.</p>
+<p class="price">From USD 1,850 per person</p>
+<a href="3-days-honeymoon.html">View Details →</a>
+</div>
+</div>
 
-    <h2>Luxury Safari Packages</h2>
+<div class="card">
+<img src="Serengeti-Hot-Air-Balloon.jpg" alt="Serengeti Hot Air Balloon Safari" loading="lazy">
+<div class="card-content">
+<span class="card-tag">4 DAYS / 3 NIGHTS</span>
+<h3>4 Days Serengeti Balloon Safari</h3>
+<p>Explore the Serengeti from Seronera to Kogatende and experience the magic of a hot-air balloon safari above the magnificent African wilderness.</p>
+<p class="price">From USD 2,390 per person</p>
+<a href="4-days-balloon-safari.html">View Details →</a>
+</div>
+</div>
 
-    <p>
-      Experience Tanzania in style with exceptional wildlife encounters,
-      unforgettable moments and carefully selected premium accommodation.
-    </p>
+<div class="card">
+<img src="Serengeti-Great-Migration.jpg" alt="Great Migration in Northern Serengeti" loading="lazy">
+<div class="card-content">
+<span class="card-tag">10 DAYS / 9 NIGHTS</span>
+<h3>10 Days Great Migration Safari</h3>
+<p>Follow the Great Migration in Northern Serengeti, with time to explore the Kogatende and Lamai areas. Experience one of nature's most remarkable wildlife journeys.</p>
+<p class="price">Custom quotation available</p>
+<a href="10-days-great-migration-safari.html">View Details →</a>
+</div>
+</div>
 
-  </div>
-
-  <div class="packages">
-
-    <!-- HONEYMOON -->
-
-    <div class="card">
-
-      <img src="Serengeti-Honeymoon.jpg"
-           alt="Serengeti Honeymoon Safari"
-           loading="lazy">
-
-      <div class="card-content">
-
-        <span class="card-tag">3 DAYS / 2 NIGHTS</span>
-
-        <h3>3 Days Serengeti Honeymoon Safari</h3>
-
-        <p>
-          Enjoy a romantic safari from Zanzibar to Serengeti,
-          with unforgettable wildlife viewing and a hot-air
-          balloon experience.
-        </p>
-
-        <p class="price">From USD 1,850 per person</p>
-
-        <a href="3-days-honeymoon.html">
-          View Details →
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <!-- BALLOON SAFARI -->
-
-    <div class="card">
-
-      <img src="Serengeti-Hot-Air-Balloon.jpg"
-           alt="Serengeti Hot Air Balloon Safari"
-           loading="lazy">
-
-      <div class="card-content">
-
-        <span class="card-tag">4 DAYS / 3 NIGHTS</span>
-
-        <h3>4 Days Serengeti Balloon Safari</h3>
-
-        <p>
-          Explore the Serengeti from Seronera to Kogatende
-          and experience the magic of a hot-air balloon safari
-          above the magnificent African wilderness.
-        </p>
-
-        <p class="price">From USD 2,390 per person</p>
-
-        <a href="4-days-balloon-safari.html">
-          View Details →
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <!-- GREAT MIGRATION -->
-
-    <div class="card">
-
-      <img src="Serengeti-Great-Migration.jpg"
-           alt="Great Migration in Northern Serengeti"
-           loading="lazy">
-
-      <div class="card-content">
-
-        <span class="card-tag">10 DAYS / 9 NIGHTS</span>
-
-        <h3>10 Days Great Migration Safari</h3>
-
-        <p>
-          Follow the Great Migration in Northern Serengeti,
-          with time to explore the Kogatende and Lamai areas.
-          Experience one of nature's most remarkable wildlife journeys.
-        </p>
-
-        <p class="price">Custom quotation available</p>
-
-        <a href="10-days-great-migration-safari.html">
-          View Details →
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
 </section>
 
-
-<!-- PANORAMA ARUSHA EXPERIENCE -->
-
+<!-- PANORAMA ARUSHA -->
 <section class="section">
+<h2 class="section-title">Beyond the National Parks</h2>
+<p class="intro">Discover another side of Tanzania with unique experiences beyond traditional wildlife safaris.</p>
 
-  <h2 class="section-title">Beyond the National Parks</h2>
-
-  <p class="intro">
-    Discover another side of Tanzania with unique experiences
-    beyond traditional wildlife safaris.
-  </p>
-
-  <div class="packages">
-
-    <div class="card panorama-card">
-
-      <img src="panorama-scenic-views.jpg"
-           alt="Beautiful panoramic views of Arusha and Mount Meru"
-           loading="lazy">
-
-      <div class="card-content">
-
-        <p class="panorama-category">
-          SCENIC ESCAPE • ARUSHA
-        </p>
-
-        <h3>Panorama Arusha Experience</h3>
-
-        <p>
-          Discover a different side of Arusha at The Panorama.
-          Enjoy breathtaking views, peaceful surroundings,
-          beautiful photography opportunities and unforgettable
-          sunset moments overlooking the landscape.
-        </p>
-
-        <div class="panorama-options">
-
-          <span>Half-Day Experience</span>
-
-          <span>Overnight Experience</span>
-
-        </div>
-
-        <a href="panorama-arusha.html">
-          Explore This Experience →
-        </a>
-
-      </div>
-
-    </div>
-
-  </div>
-
+<div class="packages">
+<div class="card panorama-card">
+<img src="panorama-scenic-views.jpg" alt="Beautiful panoramic views of Arusha and Mount Meru" loading="lazy">
+<div class="card-content">
+<p class="panorama-category">SCENIC ESCAPE • ARUSHA</p>
+<h3>Panorama Arusha Experience</h3>
+<p>Discover a different side of Arusha at The Panorama. Enjoy breathtaking views, peaceful surroundings, beautiful photography opportunities and unforgettable sunset moments overlooking the landscape.</p>
+<div class="panorama-options">
+<span>Half-Day Experience</span>
+<span>Overnight Experience</span>
+</div>
+<a href="panorama-arusha.html">Explore This Experience →</a>
+</div>
+</div>
+</div>
 </section>
-
 
 <!-- CUSTOM SAFARI -->
-
 <section class="custom">
-
-  <h2>Your Safari, Your Way</h2>
-
-  <p>
-    Looking for something different? We also arrange private,
-    family, honeymoon, photography and tailor-made safaris
-    from 1 to 12 days.
-    Every journey can be designed around your interests,
-    preferred accommodation and travel budget.
-  </p>
-
+<h2>Your Safari, Your Way</h2>
+<p>Looking for something different? We also arrange private, family, honeymoon, photography and tailor-made safaris from 1 to 12 days. Every journey can be designed around your interests, preferred accommodation and travel budget.</p>
 </section>
 
-
-<!-- CALL TO ACTION -->
-
+<!-- CONTACT -->
 <section class="cta">
-
-  <h2>Let's Plan Your Tanzania Adventure</h2>
-
-  <p>
-    Contact Geofrey and start planning your unforgettable safari.
-  </p>
-
-  <a href="https://wa.me/255680157188">
-    Chat with Geofrey on WhatsApp
-  </a>
-
+<h2>Let's Plan Your Tanzania Adventure</h2>
+<p>Contact Geofrey and start planning your unforgettable safari.</p>
+<a href="https://wa.me/255680157188">Chat with Geofrey on WhatsApp</a>
 </section>
-
 
 <!-- FOOTER -->
-
 <footer>
-
-  <p>SAFARI WITH GEOFREY | Discover the Wild Heart of Tanzania</p>
-
-  <p>WhatsApp: +255 680 157 188</p>
-
-  <p>Email: uriogeofrey330@gmail.com</p>
-
-  <p>© 2026 Safari with Geofrey. All rights reserved.</p>
-
+<p>SAFARI WITH GEOFREY | Discover the Wild Heart of Tanzania</p>
+<p>WhatsApp: +255 680 157 188</p>
+<p>Email: uriogeofrey330@gmail.com</p>
+<p>© 2026 Safari with Geofrey. All rights reserved.</p>
 </footer>
 
 </body>
